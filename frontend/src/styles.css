@@ -772,6 +772,14 @@ input[type='radio'] {
     min-width: 240px;
   }
 
+  /* On 360 px phones the 240 px menu, right-aligned to "?", starts at x=-6.
+     216 keeps it 16 px or more from the left edge (Naina, #1201). */
+  @media (max-width: 380px) {
+    .header-help-menu .action-dropdown__menu {
+      min-width: 216px;
+    }
+  }
+
   .header-help-menu .action-dropdown__item {
     min-height: 48px;
     text-decoration: none;
